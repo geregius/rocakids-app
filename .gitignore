@@ -33,3 +33,6 @@ serviceAccountKey*.json
 .idea/
 .DS_Store
 Thumbs.db
+
+# Videos tutoriales (pesados; viven solo en el disco local)
+/VideoTutoriales/
